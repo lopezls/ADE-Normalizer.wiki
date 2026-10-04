@@ -29,8 +29,8 @@ Note: to remain in scope and timeline constraint we will only construct rules fo
 
 ## Drug 1: Dupixent
 
-**Indication(s):** Atopic Dermatitis (AD)\
-**Product Information:** Patient will receive 1 box that includes 2 pens, each pen is 300 mg/2 mL\
+**Indication(s):** Asthma\
+**Product Information:** 1 box that includes 2 pens, each pen is 300 mg/2 mL\
 **Route / frequency:** Initial loading dose: 2 Pens for a total of 600 mg, then Maintenance dosing: 1 Pen for a total of 300 mg every 2 weeks starting on day 15
 
 ### ADE rules
