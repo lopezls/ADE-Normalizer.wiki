@@ -68,7 +68,7 @@ Note: to remain in scope and timeline constraint we will only construct rules fo
 | Topic | When it applies | Key points to cover | Source |
 |---|---|---|---|
 | How it works | New start, or if asked | Blocks signals from two proteins (IL-4 and IL-13) that drive airway inflammation; helps reduce asthma attacks and improve breathing | Label |
-| Common side effects | Every check-in | Injection site reactions, throat pain, a high eosinophil count on blood tests, and parasitic infections | Label (asthma) |
+| Common side effects | Every check-in | Injection site reactions, eye and eyelid problems, infections, joint pain, muscle pain, or back pain| Label|
 | Serious side effects | New start, or if asked | Allergic reactions (trouble breathing, swelling of the face, lips, tongue, or throat, fainting, hives, rash); new or worsening eye problems; joint pain that limits walking; signs of blood vessel inflammation (rash, chest pain, worse shortness of breath, numbness or tingling) | Label |
 | Storage | New start, or if asked | Keep refrigerated in the original carton; if needed, room temperature up to 25°C (77°F) for at most 14 days, then use or discard; protect from heat and sunlight | Label |
 | Before injecting | New start, or if asked | Let it reach room temperature with the cap on (about 45 minutes for the 300 mg/2 mL; about 30 minutes for the 200 mg/1.14 mL) | Label |
