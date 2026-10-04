@@ -1,12 +1,14 @@
-# Rx Call Aide: Business Requirements & Use Cases
+# Rx Call Aide
 
 *Live checklist and decision support for pharmacist patient check-in calls.*
 
 > **Demo project.** This is my own project, built on my own time and separate from any employer's systems. The call demo uses scripted, fictional conversations. No patient identifiers are collected or stored, and this is not a clinical decision tool.
 
 ---
+# Business Requirements & Use Cases
 
-## 1. Problem Statement
+
+## Problem Statement
 
 Specialty pharmacy patient management programs (PMPs) make regular check-in calls to patients on high-cost, high-risk medications. On every call, the pharmacist has to do several things at once:
 
@@ -21,13 +23,13 @@ As of today, this depends on memory and manual charting in an Excel spreadsheet.
 
 **This project is intended to use an AI assistant to listen to the call, keep a live checklist, suggest guidance when an ADE comes up, and produce a chart-ready note, while the pharmacist stays fully in control.**
 
-## 2. Background
+## Background
 
 - ADEs reported by patients are passed to manufacturers for post-marketing safety surveillance. Reports are submitted verbatim, as the patient stated them, and the manufacturer's safety team interprets and classifies them.
 - Accreditation standards for specialty pharmacy (for example URAC) emphasize documented patient touchpoints and documented clinical assessments. Missing or inconsistent documentation is a common finding.
 - Manufacturers often require ADE reporting through contract terms, so documentation gaps can have real consequences for a pharmacy.
 
-## 3. Existing Foundation
+## Existing Foundation
 
 The deployed encounter form already provides:
 
@@ -37,7 +39,7 @@ The deployed encounter form already provides:
 
 **The new work adds a live layer on top of this form.** The form becomes the structured chart note that the call produces.
 
-## 4. Goals & Success Measures
+## Goals & Success Measures
 
 | Goal | How I'll know it worked (demo scale) |
 |---|---|
@@ -47,7 +49,7 @@ The deployed encounter form already provides:
 | Pharmacist is in control | Nothing is charted or finalized without pharmacist review |
 | Explainable suggestions | Every recommendation shows which rule triggered it |
 
-## 5. Stakeholders & Users
+## Stakeholders & Users
 
 | Role | Interest |
 |---|---|
@@ -56,7 +58,7 @@ The deployed encounter form already provides:
 | **Pharmacy leadership / QA** | Needs complete, auditable documentation |
 | **Manufacturer safety team (downstream)** | Receives reports with the patient's original wording intact |
 
-## 6. Scope
+## Scope
 
 ### In scope (v1)
 - Browser-based demo, not real phone calls
@@ -71,31 +73,31 @@ The deployed encounter form already provides:
 - Statistical signal detection and trend analysis across patients
 - Any real patient data
 
-## 7. Business Requirements
+## Business Requirements
 
 Priority: **M** = must have, **S** = should have.
-Stage: **2** = simulated call, **3** = live audio.
+Stage: **1** = simulated call, **2** = live audio.
 
 | ID | Requirement | Priority | Stage |
 |---|---|---|---|
-| BR-01 | Show a live transcript of the call, attributed to pharmacist and patient (streamed from a scripted call in stage 2, from live audio in stage 3) | M | 2 |
-| BR-02 | Track identity verification (name and date of birth confirmed) on the checklist | M | 2 |
-| BR-03 | Capture the patient's contact consent: contact me, contact my doctor, both, or neither | M | 2 |
-| BR-04 | Record the drug being discussed | M | 2 |
-| BR-05 | Capture reported side effects and missed doses | M | 2 |
-| BR-06 | Detect when a reported symptom matches a known ADE for the drug, and show a recommendation in a side panel | M | 2 |
-| BR-07 | Record the guidance the pharmacist actually gave as the documented intervention | M | 2 |
-| BR-08 | Preserve the patient's verbatim wording alongside a standardized label for each event | M | 2 |
-| BR-09 | Leave any missed checklist step visibly unchecked | M | 2 |
-| BR-10 | Generate a complete, copy-paste-ready chart note at the end of the call | M | 2 |
-| BR-11 | Keep the pharmacist in control: suggestions are advisory, and nothing is finalized without review | M | 2 |
-| BR-12 | Store no patient identifiers; the transcript is not saved after the session | M | 2 |
-| BR-13 | Show which rule triggered each recommendation | S | 2 |
-| BR-14 | Capture live audio from the browser microphone and transcribe it in near real time | M | 3 |
-| BR-15 | Update the checklist and recommendation panel while the call is still in progress | M | 3 |
-| BR-16 | Display a clear "demo, not for clinical use" notice | M | 2 |
+| BR-01 | Show a live transcript of the call, attributed to pharmacist and patient (streamed from a scripted call in stage 1, from live audio in stage 2) | M | 2 |
+| BR-02 | Track identity verification (name and date of birth confirmed) on the checklist | M | 1 |
+| BR-03 | Capture the patient's contact consent: contact me, contact my doctor, both, or neither | M | 1 |
+| BR-04 | Record the drug being discussed | M | 1 |
+| BR-05 | Capture reported side effects and missed doses | M | 1 |
+| BR-06 | Detect when a reported symptom matches a known ADE for the drug, and show a recommendation in a side panel | M | 1 |
+| BR-07 | Record the guidance the pharmacist actually gave as the documented intervention | M | 1 |
+| BR-08 | Preserve the patient's verbatim wording alongside a standardized label for each event | M | 1 |
+| BR-09 | Leave any missed checklist step visibly unchecked | M | 1 |
+| BR-10 | Generate a complete, copy-paste-ready chart note at the end of the call | M | 1 |
+| BR-11 | Keep the pharmacist in control: suggestions are advisory, and nothing is finalized without review | M | 1 |
+| BR-12 | Store no patient identifiers; the transcript is not saved after the session | M | 1 |
+| BR-13 | Show which rule triggered each recommendation | S | 1 |
+| BR-14 | Capture live audio from the browser microphone and transcribe it in near real time | M | 2 |
+| BR-15 | Update the checklist and recommendation panel while the call is still in progress | M | 2 |
+| BR-16 | Display a clear "demo, not for clinical use" notice | M | 1 |
 
-## 8. Use Cases
+## Use Cases
 
 ### UC-01: Routine check-in, no adverse event
 **Actor:** Pharmacist
@@ -149,7 +151,7 @@ Stage: **2** = simulated call, **3** = live audio.
 
 **Requirements:** BR-10, BR-11
 
-## 9. Non-Functional Requirements
+## Non-Functional Requirements
 
 | Area | Requirement |
 |---|---|
@@ -159,7 +161,7 @@ Stage: **2** = simulated call, **3** = live audio.
 | **Safety** | Advisory only; pharmacist always decides |
 | **Clarity** | Demo and not-for-clinical-use notices are always visible |
 
-## 10. Assumptions & Constraints
+## Assumptions & Constraints
 
 - One-week bootcamp timeline
 - Browser microphone only
@@ -168,15 +170,15 @@ Stage: **2** = simulated call, **3** = live audio.
 - Speech-to-text provider to be chosen (streaming-capable)
 - An AI model performs the extraction and rule matching, using my rules table
 
-## 11. Delivery Stages
+## Delivery Stages
 
 | Stage | What exists | Demoable? |
 |---|---|---|
-| **1** | Deployed encounter form with privacy-by-design patient number | Yes (done) |
-| **2** | Scripted call streams in; checklist, recommendations, and note all work | Yes |
-| **3** | Live microphone, WebSocket, and streaming transcription replace the script | Yes, if time allows |
+| **Pre-Stage** | Deployed encounter form with privacy-by-design patient number | Yes (done) |
+| **1** | Scripted call streams in; checklist, recommendations, and note all work | Yes |
+| **2** | Live microphone, WebSocket, and streaming transcription replace the script | Yes, if time allows |
 
-## 12. Traceability
+## Traceability
 
 | Use case | Requirements covered |
 |---|---|
