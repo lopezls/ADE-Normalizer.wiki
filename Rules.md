@@ -38,9 +38,10 @@ Note: to remain in scope and timeline constraint we will only construct rules fo
 | Rule ID | Patient might say (trigger phrases) | Standardized label | Recommendation to show the pharmacist | Contact Physician When | Source |
 |---|---|---|---|---|---|
 | D1-01 | diarrhea, loose stool(s), increased bowel movements | Diarrhea | Hydration, replace electrolytes, Imodium, BRAT diet | Diarrhea lasting more than 2 days, signs of dehydration, fever of 102°F or higher, stools containing blood or pus | [Mayo Clinic](https://my.clevelandclinic.org/health/diseases/4108-diarrhea) |
-| D1-02 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| D1-03 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
+| D1-02 | redness, swelling, lump where injected, injection site reaction, warm | Injection site reactions | [ ] | [ ] | [ ] | [ ] |
+| D1-03 | itchy eyes, eyelid inflammation, red eyelids, blurry vision | eye and eyelid problems | [ ] | [ ] | [ ] | [ ] |
 
+Injection site reactions, eye and eyelid problems, infections, joint pain, muscle pain, or back pain
 ### Missed-dose rule
 
 | Rule ID | Situation | Recommendation to show the pharmacist | Source |
