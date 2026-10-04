@@ -88,14 +88,6 @@ Note: to remain in scope and timeline constraint we will only construct rules fo
 
 ---
 
-## EXAMPLE ROW (format only; delete before publishing)
-
-| Rule ID | Patient might say | Standardized label | Seriousness prompts | Recommendation | Escalate when | Source |
-|---|---|---|---|---|---|---|
-| EX-01 | "diarrhea," "loose stools," "stomach upset," "going to the bathroom a lot" | Diarrhea | Any ER visit or admission? Signs of dehydration? How long has it lasted? | Replace fluids; consider an anti-diarrheal if needed; ask about duration and other symptoms | Fever, blood in stool, signs of dehydration, or symptoms that persist or worsen | [check the drug's label] |
-
----
-
 ## Rules that apply to every drug
 
 | Rule | Behavior |
