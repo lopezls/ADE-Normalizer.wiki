@@ -1,6 +1,6 @@
 # Rules Table
 
-*Pharmacist-authored demo content. Not clinical guidance.*
+*Pharmacist-authored demo content. Not clinical guidance.*\
 *Last reviewed: 10/04/2026*
 
 ## How to read this
@@ -25,10 +25,13 @@ Source: https://www.fda.gov/safety/reporting-serious-problems-fda/what-serious-a
 
 ---
 
+Note: to remain in scope and timeline constraint we will only construct rules for selected indications, adults 18+, speaking directly to patient, and if multiple loading doses available based on weight or other criteria one treatment regimen will be selected
+
 ## Drug 1: Dupixent
 
-**Indication(s):** [ ]
-**Route / frequency:** [ ]
+**Indication(s):** Atopic Dermatitis (AD)\
+**Product Information:** Patient will receive 1 box that includes 2 pens, each pen is 300 mg/2 mL\
+**Route / frequency:** Initial loading dose: 2 Pens for a total of 600 mg, then Maintenance dosing: 1 Pen for a total of 300 mg every 2 weeks starting on day 15
 
 ### ADE rules
 
@@ -49,6 +52,28 @@ Source: https://www.fda.gov/safety/reporting-serious-problems-fda/what-serious-a
 | Rule ID | Combination | Recommendation | Source |
 |---|---|---|---|
 | D1-RF | [e.g. symptom A together with symptom B] | [ ] | [ ] |
+
+### Call steps (all drugs, every check-in)
+
+| Step | Key points | Source |
+|---|---|---|
+| Self-identify | State your name, title, and where you're calling from | Standard practice (demo) |
+| Recording disclosure | Tell the patient the call is being recorded | Standard practice (demo) |
+| Verify patient identity | Confirm the patient's date of birth before discussing any PHI | Standard practice (demo) |
+| Manufacturer reporting and consent | Explain that side effects and product complaints are reported to the manufacturer, and ask whether they may contact the patient, the doctor, both, or neither if they have follow up questions | Standard practice (demo) |
+| Closing reminder | Tell the doctor about any side effects; call 911 for a serious emergency | Standard practice (demo) |
+
+### Dupixent counseling topics (Indication: Asthma)
+
+| Topic | When it applies | Key points to cover | Source |
+|---|---|---|---|
+| How it works | New start, or if asked | Blocks signals from two proteins (IL-4 and IL-13) that drive airway inflammation; helps reduce asthma attacks and improve breathing | Label |
+| Common side effects | Every check-in | Injection site reactions, throat pain, a high eosinophil count on blood tests, and parasitic infections | Label (asthma) |
+| Serious side effects | New start, or if asked | Allergic reactions (trouble breathing, swelling of the face, lips, tongue, or throat, fainting, hives, rash); new or worsening eye problems; joint pain that limits walking; signs of blood vessel inflammation (rash, chest pain, worse shortness of breath, numbness or tingling) | Label |
+| Storage | New start, or if asked | Keep refrigerated in the original carton; if needed, room temperature up to 25°C (77°F) for at most 14 days, then use or discard; protect from heat and sunlight | Label |
+| Before injecting | New start, or if asked | Let it reach room temperature with the cap on (about 45 minutes for the 300 mg/2 mL; about 30 minutes for the 200 mg/1.14 mL) | Label |
+| Injection technique | New start, or if asked | Thigh or abdomen, staying 2 inches from the navel; upper arm only if someone else gives it | Label / IFU |
+| Missed dose, every other week | New start, if asked, and every check-in | Inject within 7 days of the missed dose and continue the original schedule; if more than 7 days, wait for the next scheduled dose | Manufacturer patient FAQ |
 
 ---
 
