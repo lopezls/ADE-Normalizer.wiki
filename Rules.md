@@ -35,9 +35,9 @@ Note: to remain in scope and timeline constraint we will only construct rules fo
 
 ### ADE rules
 
-| Rule ID | Patient might say (trigger phrases) | Standardized label | Seriousness prompts (what to ask) | Recommendation to show the pharmacist | Escalate when | Source |
-|---|---|---|---|---|---|---|
-| D1-01 | [ ] | [ ] | [e.g. ER visit? admitted? interfering with daily life?] | [ ] | [ ] | [label section / reference] |
+| Rule ID | Patient might say (trigger phrases) | Standardized label | Recommendation to show the pharmacist | Contact Physician When | Source |
+|---|---|---|---|---|---|
+| D1-01 | diarrhea, loose stool(s), increased bowel movements | Diarrhea | Hydration, replace electrolytes, Imodium, BRAT diet | Diarrhea lasting more than 2 days, signs of dehydration, fever of 102°F or higher, stools containing blood or pus | [Mayo Clinic](https://my.clevelandclinic.org/health/diseases/4108-diarrhea) |
 | D1-02 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | D1-03 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 
