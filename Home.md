@@ -33,7 +33,7 @@ As of today, this depends on memory and manual charting in an Excel spreadsheet.
 
 The deployed encounter form already provides:
 
-- Drug selection (Dupixent, Nemluvio, Jascayd, Tymlos, Rezdiffra) with indication options that depend on the drug
+- Drug selection (Dupixent, Jascayd, and Tymlos) with indication options that depend on the drug
 - Start of therapy, medication-list changes, events reported, and interventions provided
 - A privacy-by-design patient identifier: the entered ID is never stored and is replaced with a sequential patient number
 
