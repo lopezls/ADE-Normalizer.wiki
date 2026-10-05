@@ -9,7 +9,7 @@ The AI matches what the patient says against the trigger phrases in each rule. W
 
 ### Seriousness criteria
 
-In order to maintain scope of project and reflect common practice if it is a _not a serious event_ it will be categorized as _mild_
+In order to maintain scope of project and reflect common practice if it is a _not a serious event_ it will be categorized as _non-serious_
 
 A report is _serious_ when the patient outcome is one of  (FDA MedWatch definition):
 
@@ -75,10 +75,10 @@ Note: to remain in scope and timeline constraint we will only construct rules fo
 ---
 
 ## Drug 2: Jascayd
-*(same structure)*
+*(coming soon)*
 
 ## Drug 3: Tymlos
-*(same structure)*
+*(coming soon)*
 
 ---
 
