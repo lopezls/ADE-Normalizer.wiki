@@ -88,8 +88,8 @@ Note: to remain within scope and timeline constraints, we will only construct ru
 
 | Rule | Behavior |
 |---|---|
-| **Missed dose** | If a reported missed dose occurs suggest helpful ways to ensure compliance such as: alarms, pill boxes, use of calendars. |
-| **Seriousness prompts** | Always ask about ER visits, hospitalization |
+| **Missed dose: adherence support** | If a missed dose is reported, suggest helpful ways to support adherence, such as alarms, pill boxes, and calendars |
+| **Seriousness prompts** | Always ask about ER visits and hospitalization |
 | **Patient's own attribution** | If the patient blames something else (food poisoning, a new supplement), record it as stated; do not decide causality |
 | **Unmatched symptom** | If nothing matches, record the verbatim text and show "no rule matched; pharmacist to assess" |
 | **Verbatim first** | The patient's exact words always stay in the note next to the standardized label |
