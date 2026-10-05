@@ -88,7 +88,7 @@ Note: to remain within scope and timeline constraints, we will only construct ru
 
 | Rule | Behavior |
 |---|---|
-| **Missed dose: adherence support** | If a missed dose is reported, suggest helpful ways to support adherence, such as alarms, pill boxes, and calendars |
+| **Missed dose: adherence support** | If a missed dose is reported, the pharmacist should suggest ways to support adherence, such as alarms, pill boxes, and calendars. This appears as a pending checklist item, and if it is not covered by the end of the call, it is flagged as not covered |
 | **Seriousness prompts** | Always ask about ER visits and hospitalization |
 | **Patient's own attribution** | If the patient blames something else (food poisoning, a new supplement), record it as stated; do not decide causality |
 | **Unmatched symptom** | If nothing matches, record the verbatim text and show "no rule matched; pharmacist to assess" |
