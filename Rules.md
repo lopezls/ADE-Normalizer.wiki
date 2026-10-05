@@ -5,7 +5,7 @@
 
 ## How to read this
 
-The AI matches what the patient says against the trigger phrases in each rule. When a rule matches, the pharmacist sees the recommendation and the name of the rule that triggered it. The pharmacist decides what to say and whether an event meets seriousness criteria. The tool only prompts.
+The AI matches what the patient says against the trigger phrases in each rule. Trigger phrases are examples. The AI matches meaning, not exact words, so "the runs" or "my stomach is a mess" should still match the diarrhea rule. When a rule matches, the pharmacist sees the recommendation and the name of the rule that triggered it. Recommendations are talking points, and the pharmacist explains them in their own words. The pharmacist decides what to say and whether an event meets seriousness criteria. The tool only prompts.
 
 ### Seriousness criteria
 
@@ -38,10 +38,11 @@ Note: to remain in scope and timeline constraint we will only construct rules fo
 | Rule ID | Patient might say (trigger phrases) | Standardized label | Recommendation to show the pharmacist | Contact Physician When | Source |
 |---|---|---|---|---|---|
 | D1-01 | diarrhea, loose stool(s), increased bowel movements | Diarrhea | Hydration, replace electrolytes, Imodium, BRAT diet | Diarrhea lasting more than 2 days, signs of dehydration, fever of 102°F or higher, stools containing blood or pus | [Mayo Clinic](https://my.clevelandclinic.org/health/diseases/4108-diarrhea) |
-| D1-02 | redness, swelling, lump where injected, injection site reaction, warm, itching | Injection site reactions | warm compress, ice pack, OTC pain medication, OTC allergy medication, movement | keeps getting worse or lasts more than 1 to 2 days | [GoodRx](https://www.goodrx.com/conditions/allergies/injection-site-reaction?srsltid=AU7gw4UDfhiF378KHTScNdVAeP-Nv7pkqioaWarm6cPUVIEWA-20xxNW) |
-| D1-03 | itchy eyes, eyelid inflammation, red eyelids, blurry vision | eye and eyelid problems | Contact Physician or Optometrist as soon as possible in the meantime can try OTC artificial tears or OTC antihistamine drops | ASAP | [Medical News Today](https://www.medicalnewstoday.com/articles/dupixent-side-effects-eyes#ways-to-manage) |
-| D1-04 | cold, cold symptoms, flu like symptoms, upper respiratory infections, sinus infections | infections | Contact Physician soon as possible can use OTC Cold/Flu medicine in the mean time | ASAP | [GoodRx](https://www.goodrx.com/dupixent/dupixent-side-effects) |
-| D1-05 | joint pain, muscle pain, back pain, aches | pain | OTC pain relief, topical pain relief creams/patches, hot compress  | Pain that gets worse |  [GoodRx](https://www.goodrx.com/drugs/side-effects/common-medications-that-cause-joint-pain-cholesterol-drugs-asthma-inhalers?srsltid=AU7gw4XVNxEeoMl7fCgN723OQJslN1QBmniX0jA66H5znsvvrOlXrZVr)|
+| D1-02 | redness, swelling, lump where injected, injection site reaction, warm, itching | Injection site reactions | warm compress, ice pack, OTC pain medication, OTC allergy medication, movement | keeps getting worse, lasts more than 1 to 2 days, signs of infection | [GoodRx](https://www.goodrx.com/conditions/allergies/injection-site-reaction?srsltid=AU7gw4UDfhiF378KHTScNdVAeP-Nv7pkqioaWarm6cPUVIEWA-20xxNW) |
+| D1-03 | itchy eyes, eyelid inflammation, red eyelids, blurry vision | eye and eyelid problems | Contact Physician or Optometrist as soon as possible in the meantime can try OTC artificial tears or OTC antihistamine drops | Contact Physician soon as possible | [Medical News Today](https://www.medicalnewstoday.com/articles/dupixent-side-effects-eyes#ways-to-manage) |
+| D1-04 | cold, cold symptoms, flu like symptoms, upper respiratory infections, sinus infections | infections | Contact Physician soon as possible can use OTC Cold/Flu medicine in the mean time | Contact Physician soon as possible | [GoodRx](https://www.goodrx.com/dupixent/dupixent-side-effects) |
+| D1-05 | joint pain, muscle pain, back pain, aches | joint pain, muscle pain, or back pain | OTC pain relief, topical pain relief creams/patches, hot compress  | Pain that gets worse |  [GoodRx](https://www.goodrx.com/drugs/side-effects/common-medications-that-cause-joint-pain-cholesterol-drugs-asthma-inhalers?srsltid=AU7gw4XVNxEeoMl7fCgN723OQJslN1QBmniX0jA66H5znsvvrOlXrZVr)|
+| D1-06 | hives after my shot, swelling after injecting, trouble breathing after my last dose, rash all over | Reported allergic reaction | Advise holding the next dose until the prescriber is contacted; call 911 if breathing trouble or swelling of the face, lips, tongue, or throat occurs | Contact the prescriber right away | Label |
 
 
 ### Missed-dose rule
@@ -68,7 +69,7 @@ Note: to remain in scope and timeline constraint we will only construct rules fo
 | Common side effects | Every check-in | Injection site reactions, eye and eyelid problems, infections, joint pain, muscle pain, or back pain| Label|
 | Serious side effects | New start, or if asked | Allergic reactions (trouble breathing, swelling of the face, lips, tongue, or throat, fainting, hives, rash); new or worsening eye problems; joint pain that limits walking; signs of blood vessel inflammation (rash, chest pain, worse shortness of breath, numbness or tingling) | Label |
 | Storage | New start, or if asked | Keep refrigerated in the original carton; if needed, room temperature up to 25°C (77°F) for at most 14 days, then use or discard; protect from heat and sunlight | Label |
-| Before injecting | New start, or if asked | Let it reach room temperature with the cap on (about 45 minutes for the 300 mg/2 mL; about 30 minutes for the 200 mg/1.14 mL) | Label |
+| Before injecting | New start, or if asked | Let it reach room temperature with the cap on (about 45 minutes for the 300 mg/2 mL) | Label |
 | Injection technique | New start, or if asked | Thigh or abdomen, staying 2 inches from the navel; upper arm only if someone else gives it | Label / IFU |
 | Missed dose, every other week | New start, if asked, and every check-in | Inject within 7 days of the missed dose and continue the original schedule; if more than 7 days, wait for the next scheduled dose | Manufacturer patient FAQ |
 
