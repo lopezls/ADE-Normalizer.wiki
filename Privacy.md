@@ -32,5 +32,7 @@ An AI assistant that supports a pharmacist during a patient check-in call. It ke
 - Transcription can mishear drug names or symptoms, so the pharmacist reviews everything.
 - The rules cover one drug and one indication in this demo. They do not replace clinical judgment or the prescribing information.
 - General recommendations (for example for diarrhea) do not fit every patient or every drug.
+- Currently, the rules cover one drug (Dupixent) and one indication (asthma), with two more drugs planned.
+
 
 
