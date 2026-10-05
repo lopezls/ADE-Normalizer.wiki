@@ -96,6 +96,7 @@ Stage: **1** = simulated call, **2** = live audio.
 | BR-14 | Capture live audio from the browser microphone and transcribe it in near real time | M | 2 |
 | BR-15 | Update the checklist and recommendation panel while the call is still in progress | M | 2 |
 | BR-16 | Display a clear "demo, not for clinical use" notice | M | 1 |
+| BR-27 | Show the call transcript in a collapsible strip below the chart note, so the pharmacist can verify what the AI heard; session only, not stored | M | 2 |
 
 ## Use Cases
 
