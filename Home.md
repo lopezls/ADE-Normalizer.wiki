@@ -80,23 +80,26 @@ Stage: **1** = simulated call, **2** = live audio.
 
 | ID | Requirement | Priority | Stage |
 |---|---|---|---|
-| BR-01 | Show a live transcript of the call, attributed to pharmacist and patient (streamed from a scripted call in stage 1, from live audio in stage 2) | M | 2 |
+| BR-01 | Build the chart note live in the center panel as the call progresses: drug, consent, missed doses, events (verbatim and standardized), and interventions appear as they are detected | M | 1 |
 | BR-02 | Track identity verification (name and date of birth confirmed) on the checklist | M | 1 |
 | BR-03 | Capture the patient's contact consent: contact me, contact my doctor, both, or neither | M | 1 |
 | BR-04 | Record the drug being discussed | M | 1 |
 | BR-05 | Capture reported side effects and missed doses | M | 1 |
-| BR-06 | Detect when a reported symptom matches a known ADE for the drug, and show a recommendation in a side panel | M | 1 |
+| BR-06 | Detect when a reported symptom matches a known ADE for the drug, and show a recommendation in the right panel | M | 1 |
 | BR-07 | Record the guidance the pharmacist actually gave as the documented intervention | M | 1 |
 | BR-08 | Preserve the patient's verbatim wording alongside a standardized label for each event | M | 1 |
-| BR-09 | Leave any missed checklist step visibly unchecked | M | 1 |
+| BR-09 | Show each checklist item in red until completed and green when done; any step missed stays visibly red at the end of the call | M | 1 |
 | BR-10 | Generate a complete, copy-paste-ready chart note at the end of the call | M | 1 |
 | BR-11 | Keep the pharmacist in control: suggestions are advisory, and nothing is finalized without review | M | 1 |
 | BR-12 | Store no patient identifiers; the transcript is not saved after the session | M | 1 |
 | BR-13 | Show which rule triggered each recommendation | S | 1 |
 | BR-14 | Capture live audio from the browser microphone and transcribe it in near real time | M | 2 |
-| BR-15 | Update the checklist and recommendation panel while the call is still in progress | M | 2 |
+| BR-15 | Update the checklist, chart note, and recommendation panel while the call is still in progress | M | 2 |
 | BR-16 | Display a clear "demo, not for clinical use" notice | M | 1 |
-| BR-27 | Show the call transcript in a collapsible strip below the chart note, so the pharmacist can verify what the AI heard; session only, not stored | M | 2 |
+| BR-17 | Add checklist items triggered by what the patient reports (for example, adherence support after a missed dose); leave them red if not covered by the end of the call, and flag them in the chart note | M | 1 |
+| BR-18 | Show a ✓ / ✗ label on each checklist item, so color is not the only signal | S | 1 |
+| BR-19 | Let the pharmacist edit any entry in the chart note during and after the call | S | 1 |
+| BR-20 | Show the call transcript in a collapsible strip below the chart note, so the pharmacist can verify what the AI heard; session only, not stored | S | 1 |
 
 ## Use Cases
 
@@ -120,9 +123,11 @@ Stage: **1** = simulated call, **2** = live audio.
 **Main flow:**
 1. Patient says they missed last night's dose and had "a lot of diarrhea."
 2. System records the verbatim statement and the missed dose.
-3. System matches the symptom to a known ADE for the drug and shows a recommendation panel: *"ADE detected: diarrhea (mild). Suggested guidance: replace fluids, anti-diarrheal if needed, contact the doctor if it worsens or if fever develops."*
+3. System matches the symptom to a known ADE for the drug and shows a recommendation panel: *ADE detected: diarrhea. Suggested guidance: replace fluids, anti-diarrheal if needed, contact the doctor if it worsens or if fever develops.*
 4. Pharmacist decides what to tell the patient and speaks it.
 5. System documents the guidance actually given as the intervention.
+
+
 
 **Alternate flow:** Patient attributes the event to something else (for example food poisoning). The event is recorded as reported, including the patient's own attribution. The tool does not decide causality.
 **Postcondition:** Verbatim text, standardized label, missed dose, and intervention are all in the note.
@@ -151,6 +156,18 @@ Stage: **1** = simulated call, **2** = live audio.
 3. Pharmacist copies the note into the chart. The system does not submit anything automatically.
 
 **Requirements:** BR-10, BR-11
+
+### UC-06: Conditional step not covered
+
+**Actor:** Pharmacist
+**Main flow:**
+1. Patient reports a missed dose.
+2. System adds "offer adherence tips" to the checklist as a red item.
+3. Pharmacist does not offer any adherence suggestion before the call ends.
+4. System leaves the item red and flags it in the chart note.
+
+**Postcondition:** The gap is visible before the note is finalized.
+**Requirements:** BR-09, BR-10, BR-17
 
 ## Non-Functional Requirements
 
@@ -191,3 +208,4 @@ Stage: **1** = simulated call, **2** = live audio.
 | UC-06 | BR-09, BR-10, BR-17 |
 | Live mode (all calls) | BR-14, BR-15 |
 | Privacy and demo notice | BR-12, BR-16 |
+| Screen layout and accessibility | BR-18, BR-19, BR-20 |
