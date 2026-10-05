@@ -187,5 +187,6 @@ Stage: **1** = simulated call, **2** = live audio.
 | UC-03 | BR-03, BR-09, BR-10 |
 | UC-04 | BR-03, BR-04 |
 | UC-05 | BR-10, BR-11 |
+| UC-06 | BR-09, BR-10, BR-17 |
 | Live mode (all calls) | BR-14, BR-15 |
 | Privacy and demo notice | BR-12, BR-16 |
