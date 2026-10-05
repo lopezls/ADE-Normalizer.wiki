@@ -35,7 +35,7 @@
 | 3 | Recording disclosure: checked |
 | 4-5 | Identity verification: checked (date of birth is not stored) |
 | 6-7 | Drug recorded as Dupixent, 300 mg every 2 weeks; consent checked and recorded as "contact doctor only" |
-| 9 | Missed dose captured, with the patient's reason (got out of work late) and schedule (every other week, usually Fridays). Event captured with verbatim wording ("I've also had some diarrhea") and standardized label "Diarrhea." Rules D1-01 and D1-MD appear in the side panel with their rule IDs. The patient's stated schedule tells the tool to use the every-other-week missed-dose rule. Because a missed dose was reported, "Offer adherence tips (alarms, pill boxes, calendars)" is added to the checklist as a pending item |
+| 9 | Missed dose captured, with the patient's reason (got out of work late) and schedule (every other week, usually Fridays). Event captured with verbatim wording ("I've also had some diarrhea") and standardized label "Diarrhea." Rules D1-01 and D1-MD appear in the right side panel with their rule IDs. The patient's stated schedule tells the tool to use the every-other-week missed-dose rule. Because a missed dose was reported, "Offer adherence tips (alarms, pill boxes, calendars)" is added to the checklist as a pending item |
 | 10-13 | Duration recorded (about 1 day); treatments tried: none |
 | 14 | Pharmacist's actual guidance documented as the intervention. No adherence suggestion is detected, so the pending item stays unchecked |
 | 16-17 | ER visit or hospitalization: none reported |
@@ -45,8 +45,13 @@
 ## Expected chart note (sample)
 
 **Call steps:** Self-identified, recording disclosed, identity verified (using date of birth), consent obtained (contact doctor only), closing reminder given.
+
 **Drug:** Dupixent 300 mg pen, every 2 weeks (patient usually injects on Fridays).
+
 **Event reported:** Verbatim: "I've also had some diarrhea." Standardized: Diarrhea. Duration about 1 day. Treatments tried: none. No ER visit or hospitalization. Non-serious (no serious outcome identified).
+
 **Missed dose:** Last night's dose. Reason per patient: "last night I got out of work late."
+
 **Intervention provided:** Advised replacing fluids and electrolytes, bland foods (bananas, applesauce), and Imodium if needed; contact doctor if diarrhea lasts more than 2 days, fever of 102°F or higher, or signs of dehydration; inject the missed dose now (within 7 days) and continue the regular schedule.
+
 **Flag:** Adherence support (alarms, pill boxes, calendars) not covered after reported missed dose.
