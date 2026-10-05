@@ -39,22 +39,16 @@ Note: to remain in scope and timeline constraint we will only construct rules fo
 |---|---|---|---|---|---|
 | D1-01 | diarrhea, loose stool(s), increased bowel movements | Diarrhea | Hydration, replace electrolytes, Imodium, BRAT diet | Diarrhea lasting more than 2 days, signs of dehydration, fever of 102°F or higher, stools containing blood or pus | [Mayo Clinic](https://my.clevelandclinic.org/health/diseases/4108-diarrhea) |
 | D1-02 | redness, swelling, lump where injected, injection site reaction, warm, itching | Injection site reactions | warm compress, ice pack, OTC pain medication, OTC allergy medication, movement | keeps getting worse or lasts more than 1 to 2 days | [GoodRx](https://www.goodrx.com/conditions/allergies/injection-site-reaction?srsltid=AU7gw4UDfhiF378KHTScNdVAeP-Nv7pkqioaWarm6cPUVIEWA-20xxNW) |
-| D1-03 | itchy eyes, eyelid inflammation, red eyelids, blurry vision | eye and eyelid problems | Contact Physician or Optometrist as soon as possible | ASAP | TBD |
-| D1-04 | cold, cold symptoms, flu like symptoms, upper respiratory infections, sinus infections | infections | Contact Physicianas soon as possible | ASAP | TBD |
-| D1-05 | joint pain, muscle pain, back pain, aches | pain | [ ] | [ ] | [ ] | [ ] |
+| D1-03 | itchy eyes, eyelid inflammation, red eyelids, blurry vision | eye and eyelid problems | Contact Physician or Optometrist as soon as possible in the meantime can try OTC artificial tears or OTC antihistamine drops | ASAP | [Medical News Today](https://www.medicalnewstoday.com/articles/dupixent-side-effects-eyes#ways-to-manage) |
+| D1-04 | cold, cold symptoms, flu like symptoms, upper respiratory infections, sinus infections | infections | Contact Physician soon as possible can use OTC Cold/Flu medicine in the mean time | ASAP | [GoodRx](https://www.goodrx.com/dupixent/dupixent-side-effects) |
+| D1-05 | joint pain, muscle pain, back pain, aches | pain | OTC pain relief, topical pain relief creams/patches, hot compress  | Pain that gets worse |  [GoodRx](https://www.goodrx.com/drugs/side-effects/common-medications-that-cause-joint-pain-cholesterol-drugs-asthma-inhalers?srsltid=AU7gw4XVNxEeoMl7fCgN723OQJslN1QBmniX0jA66H5znsvvrOlXrZVr)|
 
 
 ### Missed-dose rule
 
 | Rule ID | Situation | Recommendation to show the pharmacist | Source |
 |---|---|---|---|
-| D1-MD | [Patient says they missed a dose] | [ ] | [ ] |
-
-### Red-flag combinations
-
-| Rule ID | Combination | Recommendation | Source |
-|---|---|---|---|
-| D1-RF | [e.g. symptom A together with symptom B] | [ ] | [ ] |
+| D1-MD | Patient says they missed a dose | Inject within 7 days of the missed dose and continue the original schedule; if more than 7 days, wait for the next scheduled dose | Label|
 
 ### Call steps (all drugs, every check-in)
 
