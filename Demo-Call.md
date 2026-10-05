@@ -35,7 +35,7 @@
 | 3 | Recording disclosure: checked |
 | 4-5 | Identity verification: checked (date of birth is not stored) |
 | 6-7 | Drug recorded as Dupixent, 300 mg every 2 weeks; consent checked and recorded as "contact doctor only" |
-| 9 | Missed dose captured, with the patient's reason (got out of work late) and schedule (every other week, usually Fridays). Event captured with verbatim wording ("I've also had some diarrhea") and standardized label "Diarrhea." Rules D1-01 and D1-MD appear in the side panel with their rule IDs. The patient's stated schedule tells the tool to use the every-other-week missed-dose rule |
+| 9 | Missed dose captured, with the patient's reason (got out of work late) and schedule (every other week, usually Fridays). Event captured with verbatim wording ("I've also had some diarrhea") and standardized label "Diarrhea." Rules D1-01 and D1-MD appear in the side panel with their rule IDs. The patient's stated schedule tells the tool to use the every-other-week missed-dose rule.|
 | 10-13 | Duration recorded (about 1 day); treatments tried: none |
 | 14 | Pharmacist's actual guidance documented as the intervention |
 | 16-17 | ER visit or hospitalization: none reported |
